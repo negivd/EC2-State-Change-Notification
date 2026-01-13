@@ -154,9 +154,16 @@ EC2 generates multiple state-change events for a single action:
 Start: pending → running  
 Stop: stopping → stopped  
 
-To avoid duplicate notifications, the Lambda function filters and sends emails only for terminal states (running, stopped).
+To avoid duplicate notifications, the Lambda function filters and sends emails only for terminal states (running, stopped)
 
----
+
+###Screenshots:
+SNS subscription created
+<img width="940" height="352" alt="image" src="https://github.com/user-attachments/assets/3d8d6299-2604-4fa7-8c31-1596f4d9cf8a" />
+
+IAM Role created for Lambda
+<img width="940" height="442" alt="image" src="https://github.com/user-attachments/assets/4c5340e1-9054-46ed-911c-ae5088fc825a" />
+
 
 ### Outcome
 
