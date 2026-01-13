@@ -102,6 +102,7 @@ Time: {time}
       "statusCode": 200,
       "body": json.dumps("Notification sent")
   }
+```
 ### 5. EventBridge Rule Configuration
 
 A rule was created using the AWS-managed EC2 event source.
@@ -157,12 +158,26 @@ Stop: stopping → stopped
 To avoid duplicate notifications, the Lambda function filters and sends emails only for terminal states (running, stopped)
 
 
-###Screenshots:
-SNS subscription created
+### Screenshots:
+
+#### SNS subscription created:
 <img width="940" height="352" alt="image" src="https://github.com/user-attachments/assets/3d8d6299-2604-4fa7-8c31-1596f4d9cf8a" />
 
-IAM Role created for Lambda
+#### IAM Role created for Lambda:
 <img width="940" height="442" alt="image" src="https://github.com/user-attachments/assets/4c5340e1-9054-46ed-911c-ae5088fc825a" />
+
+#### Lamda Function:
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/e9abfc15-aa5e-4b51-9613-50c388df8e9b" />
+
+#### EventBridge Rule:
+<img width="940" height="380" alt="image" src="https://github.com/user-attachments/assets/9e69849f-2fa8-4495-82aa-77ab6305f7bc" />
+
+#### Testing: Change Instance State stopped to start:
+<img width="940" height="466" alt="image" src="https://github.com/user-attachments/assets/56100793-d6f0-43d8-a9c6-ee387d2e5ca1" />
+
+#### Email Notification:
+<img width="940" height="404" alt="image" src="https://github.com/user-attachments/assets/333a8269-3d32-47e5-8358-f1254261d094" />
+<img width="940" height="391" alt="image" src="https://github.com/user-attachments/assets/b57c8815-3c36-4e6b-9e2e-3b7ddd40fdd5" />
 
 
 ### Outcome
@@ -179,3 +194,8 @@ Solution is production-ready and scalable.
 
 This assignment demonstrates event-driven automation using AWS native services.  
 The solution is simple, efficient, and follows AWS best practices for monitoring and notifications.
+
+## 👨‍💻 Author
+
+Vishwadeep Negi  
+AWS | DevOps | EC2 Stat Change Notification
